@@ -10,8 +10,9 @@ struct square {
 };
 
 /*
- * To run you can:
+ * To run you can either:
  * - open a terminal use command: make run
+ * OR
  * - Use Run -> Start Debugging
 */
 
